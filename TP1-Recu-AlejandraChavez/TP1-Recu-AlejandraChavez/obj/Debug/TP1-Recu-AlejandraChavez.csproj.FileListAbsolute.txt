@@ -1,0 +1,11 @@
+E:\Proyectos C#\TP1-Recu-AlejandraChavez\TP1-Recu-AlejandraChavez\bin\Debug\TP1-Recu-AlejandraChavez.exe.config
+E:\Proyectos C#\TP1-Recu-AlejandraChavez\TP1-Recu-AlejandraChavez\bin\Debug\TP1-Recu-AlejandraChavez.exe
+E:\Proyectos C#\TP1-Recu-AlejandraChavez\TP1-Recu-AlejandraChavez\bin\Debug\TP1-Recu-AlejandraChavez.pdb
+E:\Proyectos C#\TP1-Recu-AlejandraChavez\TP1-Recu-AlejandraChavez\obj\Debug\TP1-Recu-AlejandraChavez.csproj.AssemblyReference.cache
+E:\Proyectos C#\TP1-Recu-AlejandraChavez\TP1-Recu-AlejandraChavez\obj\Debug\TP1-Recu-AlejandraChavez.csproj.CoreCompileInputs.cache
+E:\Proyectos C#\TP1-Recu-AlejandraChavez\TP1-Recu-AlejandraChavez\obj\Debug\TP1-Recu-AlejandraChavez.exe
+E:\Proyectos C#\TP1-Recu-AlejandraChavez\TP1-Recu-AlejandraChavez\obj\Debug\TP1-Recu-AlejandraChavez.pdb
+D:\Proyectos C#\TP1-Recu-AlejandraChavez\TP1-Recu-AlejandraChavez\obj\Debug\TP1-Recu-AlejandraChavez.csproj.AssemblyReference.cache
+D:\Proyectos C#\TP1-Recu-AlejandraChavez\TP1-Recu-AlejandraChavez\obj\Debug\TP1-Recu-AlejandraChavez.csproj.CoreCompileInputs.cache
+D:\Proyectos C#\TP1-Recu-AlejandraChavez\TP1-Recu-AlejandraChavez\obj\Debug\TP1-Recu-AlejandraChavez.exe
+D:\Proyectos C#\TP1-Recu-AlejandraChavez\TP1-Recu-AlejandraChavez\obj\Debug\TP1-Recu-AlejandraChavez.pdb
